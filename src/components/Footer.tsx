@@ -87,9 +87,9 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] font-sans text-[#64748B]">
           <p>© 2026 Mashnu AI. All rights reserved.</p>
           <div className="flex gap-4">
-            <a href="#" className="hover:text-[#0F172A] transition-colors">Privacy Policy</a>
+            <a href="/privacy.html" className="hover:text-[#0F172A] transition-colors">Privacy Policy</a>
             <span>•</span>
-            <a href="#" className="hover:text-[#0F172A] transition-colors">Terms of Service</a>
+            <a href="/terms.html" className="hover:text-[#0F172A] transition-colors">Terms of Service</a>
           </div>
         </div>
       </div>
